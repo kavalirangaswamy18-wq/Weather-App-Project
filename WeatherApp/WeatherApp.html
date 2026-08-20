@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WeatherApp-javascript</title>
+    <link rel="stylesheet" href="../node_modules/bootstrap/dist/css/bootstrap.css"></link>
+    <link rel="stylesheet" href="../node_modules/bootstrap-icons/font/bootstrap-icons.css"></link>
+    <script src="./WeatherApp.js"></script>
+</head>
+<body onload="bodyWeatherData('Delhi')"class="container-fuild pt-3"
+style="
+background-image: url('D:\Fullstack\Frontend\JavaScript\Projects\WeatherApp\images');
+background-repeat: no-repeat;
+background-size:cover ;
+">
+    <header class="d-flex align-items-center justify-content-between mx-lg-3">
+        <div class="d-flex align-items-center">
+            <div class="bi bi-cloud-fill text-white bg-primary p-1 rounded rounded-2"></div>
+            <h3 class="text-white mx-2">SkyCast</h3>
+        </div>
+        <div class="input-group" style="width: 500px;">
+            <button class="bi bi-search btn btn-primary" onclick="searchClick()"></button>
+            <input id="txtCity" type="text" class="form-control" placeholder="Search for City or Airport....">
+        </div>
+        <div>
+            <button class="bi bi-crosshair btn btn-warning "></button>
+            <button class="bi bi-gear btn btn-warning"></button>
+        </div>
+    </header> 
+    <section class="w-100 text-center">
+        <div>
+            <br>
+            <br>
+            <h2 class="text-white" id="lblCity"></h2>
+            <p class="text-white">Monday, 16 feb 2026 |10:30pm</p>
+        </div>
+        <div class="d-flex justify-content-center align-items-center">
+            <span class="bi-brightness-high-fill text-warning"style="font-size: 70px;"></span>
+            <div>
+                <span id="lblTemp" class="text-white mx-3 fw-bold"style="font-size: 70px;"></span>
+                <p class="text-white fw-bold" id="lblDescription"></p>
+            </div>
+        </div>
+    </section>
+    <main class="d-flex justify-content-center">
+        <div class="card mt-5 text-center border border-1 p-2 mx-5"style="width: 200px;">
+        <span class="bi bi-droplet-half card-header fs-3 text-primary"></span>
+            <div class="card-body text-dark">
+                <p class="fs-5 fw-bold card-title">HUMIDITY</p>
+                <span class="fs-4 fw-bold" id="lblHumidity"></span>
+                <input type="range" class="form-range" min="1"max="100"value="64">
+            </div>
+        </div>
+         <div class="card mt-5 text-center border border-1 p-2 mx-5"style="width: 200px;">
+        <span class="bi bi-wind card-header fs-3 text-primary"></span>
+            <div class="card-body text-dark">
+                <p class="fs-5 fw-bold card-title">WIND SPEED</p>
+                <span class="fs-4 fw-bold" id="lblWindSpeed"></span>
+                <p>West Nothwest</p>
+            </div>
+        </div>
+         <div class="card mt-5 text-center border border-1 p-2 mx-5"style="width: 200px;">
+        <span class="bi bi-eye card-header fs-3 text-primary"></span>
+            <div class="card-body text-dark">
+                <p class="fs-5 fw-bold card-title">VISIBILITY</p>
+                <span class="fs-4 fw-bold" id="lblVisibility"></span>
+                <p class="text-success">Clear sky conditions</p>
+            </div>
+        </div>
+    </main>
+</body>
+</html>
+ 
